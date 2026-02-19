@@ -1,4 +1,6 @@
 import { Fragment, useEffect, useState } from 'react'
+
+const BASE = import.meta.env.BASE_URL
 import {
   imgCardPractice,
   imgCardCourses,
@@ -811,7 +813,7 @@ export function CategoryCards({
       <section className="relative flex-1 w-full overflow-hidden rounded-lg">
         {/* Full-bleed background image */}
         <img
-          src="/pebble-beach.png"
+          src={`${BASE}pebble-beach.png`}
           alt=""
           className="absolute inset-0 w-full h-full object-cover pointer-events-none"
           style={{ objectPosition: 'left center' }}
@@ -948,7 +950,7 @@ export function CategoryCards({
   if (tournamentsOpen && selectedTournamentId === 'pebble-beach-gameplay') {
     const PAR_BY_HOLE = [4, 3, 4, 4, 3, 5, 3, 4, 4, 4, 4, 3, 4, 5, 4, 3, 4, 5]
     const currentPar = PAR_BY_HOLE[(currentHole - 1) % 18]
-    const HOLE_IMAGES = ['/gameplay.png', '/gameplay-hole2.png', '/gameplay-hole3.png', '/gameplay-hole4.png']
+    const HOLE_IMAGES = [`${BASE}gameplay.png`, `${BASE}gameplay-hole2.png`, `${BASE}gameplay-hole3.png`, `${BASE}gameplay-hole4.png`]
     const holeImage = HOLE_IMAGES[Math.min(currentHole - 1, HOLE_IMAGES.length - 1)]
     const leaderboardType: 'tournament' | 'ctp' | 'longdrive' | 'none' =
       currentHole >= 4 ? 'none' : currentPar === 3 ? 'ctp' : currentHole >= 3 ? 'longdrive' : 'tournament'
@@ -1475,7 +1477,7 @@ export function CategoryCards({
             style={{ fontFamily: "'Barlow', sans-serif", minHeight: 200 }}
           >
             <img
-              src="/wm-phoenix-open.png"
+              src={`${BASE}wm-phoenix-open.png`}
               alt=""
               className="absolute inset-0 w-full h-full object-cover pointer-events-none"
               style={{ objectPosition: 'center center' }}
@@ -2003,7 +2005,7 @@ export function CategoryCards({
                 style={{ borderColor: '#22C55E', width: 420, minHeight: 320 }}
               >
                 <img
-                  src="/pebble-beach.png"
+                  src={`${BASE}pebble-beach.png`}
                   alt=""
                   className="absolute inset-0 w-full h-full object-cover pointer-events-none"
                   style={{ objectPosition: 'left center' }}
@@ -2095,7 +2097,7 @@ export function CategoryCards({
                 style={{ borderColor: '#6B7280', width: 420, minHeight: 320 }}
               >
                 <img
-                  src="/wm-phoenix-open.png"
+                  src={`${BASE}wm-phoenix-open.png`}
                   alt=""
                   className="absolute inset-0 w-full h-full object-cover pointer-events-none"
                   style={{ objectPosition: 'center center' }}
