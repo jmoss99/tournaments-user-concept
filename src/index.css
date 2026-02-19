@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Acumin Pro ExtraCondensed';
+  font-style: italic;
+  font-weight: 700;
+  src: local('Acumin Pro ExtraCondensed Bold Italic');
+}
+
+:root {
+  --color-primary: #cd1b32;
+  --color-success: #22c55e;
+  --color-surface-dark: #1f1f1f;
+  --color-surface-black: #000000;
+  --font-body: "Barlow", system-ui, sans-serif;
+  --font-hero: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+  --font-acumin: "Acumin Pro ExtraCondensed", "Barlow Condensed", system-ui, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  background: #000;
+}
